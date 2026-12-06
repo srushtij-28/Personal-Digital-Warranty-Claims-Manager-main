@@ -1,0 +1,26 @@
+Features:
+Register products with purchase and warranty details.
+Store product serial numbers and seller information.
+Record warranty claim requests.
+Track claim status: Submitted, Under Review, Approved, Rejected, Completed.
+Search claims by product name or serial number.
+Update claim status and remarks.
+View active warranties and expired warranties.
+Generate claim summary reports.
+Store records in JSON files.
+
+1. Project Folder Structure:
+Digital_Warranty_Claims_Manager/
+│
+├── main.py
+├── warranty_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   ├── products.json
+│   └── claims.json
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
